@@ -1,0 +1,11 @@
+public class Hello {
+    public static void main(String[] args) {
+        int a =  10;
+        int b = 20;
+        int c = a + b;
+        System.out.println("Hello, World!");
+        System.out.println("Welcome to Java programming.");
+        System.out.println("The sum of a and b is: " + c);
+        System.out.println("The sum of a and b is: " + c);System.out.println("The sum of a and b is: " + c);
+    }
+}
